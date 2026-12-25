@@ -5,13 +5,13 @@
 <h1 align="center">Hi, I'm Charan Gundepinni</h1>
 
 <p align="center">
-  <strong>SoC &amp; ASIC Front-End · RTL Design &amp; Verification</strong><br/>
-  SystemVerilog · UVM · AMBA AXI4/APB · RISC-V
+  <strong>CPU, SoC &amp; ASIC Front-End · RTL Design &amp; Verification · Low-Power Verification</strong><br/>
+  SystemVerilog · UVM · AMBA AXI4/APB · RISC-V · UPF
 </p>
 
 <p align="center">
-  M.S. Electrical Engineering · Colorado State University · Expected December 2026<br/>
-  Seeking full-time roles in SoC/ASIC RTL design and design verification after graduation
+  M.S. Electrical Engineering · Colorado State University · December 2026<br/>
+  Incoming CPU Design Verification Engineer (low-power verification) · Starting 2027
 </p>
 
 <p align="center">
@@ -20,8 +20,8 @@
   <a href="https://github.com/Charan6556?tab=repositories">All Projects</a> ·
   <a href="#technical-skills">Technical Skills</a> ·
   <a href="#selected-projects">Selected Projects</a> ·
-  <a href="#professional-experience">Professional Experience</a> ·
-  <a href="#teaching-experience">Teaching Experience</a>
+  <a href="#teaching-experience">Teaching Experience</a> ·
+  <a href="#training--certifications">Training &amp; Certifications</a>
 </p>
 
 <p align="center">
@@ -37,15 +37,15 @@
 
 ## [About Me](#about-me)
 
-I'm an electrical engineering graduate student focused on **SoC and ASIC front-end design and verification**. I write **Verilog/SystemVerilog RTL** and then verify it myself with **UVM testbenches**, using reference models, **SystemVerilog Assertions (SVA)**, and functional coverage to check that the design does what it should.
+I'm an electrical engineering graduate (M.S., Colorado State University) focused on **CPU, SoC and ASIC front-end design and verification**. I'm starting my career as a CPU design verification engineer working on low-power verification. I write **Verilog/SystemVerilog RTL** and verify it myself with **UVM testbenches**, using reference models, **SystemVerilog Assertions (SVA)**, and functional coverage to check that the design does what it should.
 
-Alongside my studies, I'm an **ASIC Design Verification Trainee at Maven Silicon**.
+I completed an **800-hour Advanced VLSI Design and Verification training program at Maven Silicon** alongside my master's.
 
 My featured projects are a **power-gated 4×4 INT8 systolic array accelerator** and a **five-stage RV32I processor**. I verified the accelerator’s UPF power sequencing in Cadence Xcelium and ran an MNIST CNN that matched the Python INT8 reference bit-for-bit on 100 test images. On the RV32I core, a self-playing Snake game compiled with clang ran **56.9M instructions at 1.216 CPI** in Verilator.
 
-I also designed and verified an AXI4 memory slave, APB peripherals, a synchronous FIFO, and a packet router. I’m integrating my own blocks into a small RISC-V SoC.
+I also designed and verified an AXI4 memory slave, APB peripherals, a synchronous FIFO, and a packet router.
 
-As a **Graduate Teaching Assistant for ECE 252 at Colorado State University**, I lead three labs each week and help students take digital circuits from Boolean logic to FPGA implementation. I also use Python, PyTorch, and TensorFlow for signal-processing and machine-learning projects.
+As a **Graduate Teaching Assistant for ECE 252 at Colorado State University**, I led three labs each week and helped students take digital circuits from Boolean logic to FPGA implementation. I also use Python, PyTorch, and TensorFlow for signal-processing and machine-learning projects.
 
 ## [Technical Skills](#technical-skills)
 
@@ -57,7 +57,7 @@ As a **Graduate Teaching Assistant for ECE 252 at Colorado State University**, I
 | **Functional verification** | Verification plans, directed and constrained-random stimulus, independent scoreboards, reference models, readback checks, boundary testing, error injection, mutation testing |
 | **Assertions & coverage** | SystemVerilog Assertions, bound FIFO/FSM properties, APB protocol checks, coverpoints, cross coverage |
 | **ASIC lint & synthesis** | Verilator RTL lint, Yosys and Cadence Genus logic synthesis, SKY130 standard-cell mapping, timing/QoR reports, synthesis netlists and cell-area reports |
-| **Low-power design** | Clock gating, power gating, multi-VT, DVFS, UPF power-aware simulation (Xcelium), static and dynamic power analysis |
+| **Low-power verification** | UPF power-aware simulation (Cadence Xcelium), power gating, isolation, retention, power-sequencing fault injection, clock gating |
 | **Simulation & waveform debug** | Cadence Xcelium, SimVision, Synopsys VCS, Verilator, waveform analysis, Perl multi-seed regression scripts |
 | **Processor architecture** | RV32I five-stage pipeline: forwarding, load-use stalls, branch/jump flush; instruction formats and immediate decoding; bare-metal C on the core with performance counters; 8-bit nanoprocessor design |
 | **Performance analysis** | CPI/IPC analysis, caches, branch prediction, multicore scaling, Sniper simulator, OpenMP |
@@ -74,6 +74,7 @@ As a **Graduate Teaching Assistant for ECE 252 at Colorado State University**, I
 | **EDA tools** | Synopsys Verdi, Design Compiler, SpyGlass, ModelSim, QuestaSim |
 | **ASIC & FPGA concepts** | ASIC/FPGA design flows, static timing analysis (STA) basics, RTL lint, CDC/RDC and DFT fundamentals |
 | **Development environment** | Linux, Git, Make, clang/LLVM |
+| **Low-power concepts** | Multi-VT, DVFS, static and dynamic power analysis |
 
 ## [Selected Projects](#selected-projects)
 
@@ -135,13 +136,13 @@ A parameterized FIFO with an independent queue-based scoreboard and assertions f
 - Checked full/empty boundaries, data ordering, and blocked overflow/underflow attempts with directed fill-and-drain sequences.
 - **Recorded run:** 16 accepted writes, 16 accepted reads, no remaining reference entries, and zero UVM warnings, errors, or fatals.
 
-### In Progress
+### Paused
 
-- **RISC-V SoC:** integrating my RV32I core, on-chip SRAM, and the AXI4 memory slave with APB peripherals, plus branch prediction and an L1 cache. Target is Tiny Tapeout.
+- **RISC-V SoC:** began integrating my RV32I core, on-chip SRAM and the AXI4 memory slave with APB peripherals (work completed in 2026).
 
 ### Coursework Projects
 
-- **Computer Architecture (ECE 452):** compared in-order and out-of-order cores in Sniper (3.7× IPC for 1.7× power), swept cache sizes, branch predictors, and core counts (4–64), and measured OpenMP scaling on an 8-core Apple M3 (4.7× speedup).
+- **Computer Architecture (ECE 452):** compared in-order and out-of-order cores in Sniper. The out-of-order core showed 3.7× higher IPC at 1.7× the power, yet finished slower and used about 1.85× the energy on the multithreaded workload, because spin-waiting inflated its IPC. Also swept cache sizes, branch predictors and core counts (4–64), and measured OpenMP scaling on an 8-core Apple M3 (4.7× speedup).
 - **VLSI Design (ECE 571):** sized NAND2 gates for 100–500 fF loads in Cadence Virtuoso (180 nm), drew the layouts with fingering, and passed DRC and LVS.
 
 <details>
@@ -154,19 +155,6 @@ A parameterized FIFO with an independent queue-based scoreboard and assertions f
 
 </details>
 
-## [Professional Experience](#professional-experience)
-
-### ASIC Design Verification Trainee · Maven Silicon
-
-**January 2026 – Present**
-
-- Developed **Verilog RTL for digital designs** as part of **ASIC front-end training**.
-- Built foundational knowledge of **static timing analysis (STA), FPGA architecture, RISC-V, and design for test (DFT)**.
-- Developed **SystemVerilog/UVM testbenches** using **directed and constrained-random tests**.
-- Used **SystemVerilog Assertions (SVA) and functional coverage** to check design behavior and track exercised scenarios.
-- Debugged **RTL and testbench issues** using **Synopsys VCS and Verdi**.
-- Mentored peers in **Verilog, SystemVerilog, UVM, and RTL design**.
-
 ## [Teaching Experience](#teaching-experience)
 
 ### Graduate Teaching Assistant · Colorado State University
@@ -174,10 +162,10 @@ A parameterized FIFO with an independent queue-based scoreboard and assertions f
 **ECE 252 — Introduction to Digital Circuits · Fall 2026**  
 Working with **Prof. Anura Jayasumana**
 
-- Lead **three lab sessions each week**, taking students from truth tables and Karnaugh maps through schematic capture and Verilog in Quartus to FPGA implementation on the **DE10-Lite**.
-- Hold office hours on Boolean algebra, flip-flops, and Mealy and Moore state machines.
-- Help students find unintended latches, trace wrong state transitions, and debug differences between simulation and the FPGA.
-- Grade lab reports and help students explain how logic, timing, and state transitions affect their results.
+- Led **three lab sessions each week**, taking students from truth tables and Karnaugh maps through schematic capture and Verilog in Quartus to FPGA implementation on the **DE10-Lite**.
+- Held office hours on Boolean algebra, flip-flops, and Mealy and Moore state machines.
+- Helped students find unintended latches, trace wrong state transitions, and debug differences between simulation and the FPGA.
+- Graded lab reports and helped students explain how logic, timing, and state transitions affect their results.
 
 #### Hardware Build: 8-Bit Nanoprocessor
 
@@ -201,10 +189,16 @@ For the lab interview, I designed an **8-bit nanoprocessor from scratch in Quart
 - **Test the checker:** inject a bug on purpose and make sure the test fails (router mutation test: 74 bad packets caught).
 - **Keep the proof:** save scoreboard results, coverage reports, and waveforms for every result I report.
 
+## [Training & Certifications](#training--certifications)
+
+**Advanced VLSI Design and Verification (800-hour blended program)** · Maven Silicon · 2026  
+Certificate ID: MS/25-26/0365  
+Verilog RTL, SystemVerilog/UVM testbenches, SVA and functional coverage, and debugging with Synopsys VCS and Verdi; foundations in STA, FPGA architecture, RISC-V and DFT.
+
 ## [Education](#education)
 
 **Colorado State University**  
-M.S. in Electrical Engineering · GPA: 3.611 · Expected December 2026  
+M.S. in Electrical Engineering · GPA: 3.62 · December 2026  
 Coursework: Computer Architecture, VLSI Design, Semiconductor Memory, Digital Design, Machine Learning
 
 **VNR Vignana Jyothi Institute of Engineering and Technology**, Hyderabad, India  
@@ -213,7 +207,7 @@ B.Tech in Electronics and Communication Engineering · 2020 – 2024
 ---
 
 <p align="center">
-  Interested in SoC/ASIC RTL design and design verification opportunities.<br/>
+  Always happy to talk RTL design, verification and low-power.<br/>
   <a href="mailto:charangundepinni@gmail.com"><strong>charangundepinni@gmail.com</strong></a> ·
   <a href="https://www.linkedin.com/in/charan-gundepinni"><strong>Let's connect on LinkedIn</strong></a>
 </p>
